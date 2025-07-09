@@ -6,5 +6,5 @@ Purpose:
 
 Technology Stack: 
 * Framework / Library: React.js, Vite, Tailwind CSS 
-* Tooling: Git (plans to migrate to Azure, and Azure DevOps TBD) 
+* Tooling: Git (plans to migrate to Azure, and Azure DevOps: TBD) 
 * Hosting: Azure
