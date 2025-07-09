@@ -16,6 +16,6 @@ Build for Production:
 
 Deployment Process:
 * Code is deployed to Azure using azure static webapps 
-* “--environment-production” deploys to the production environment. This can be changed to a “dev” branch before production if needed
+* `--environment-production` deploys to the production environment. This can be changed to a “dev” branch before production if needed
 * Note that the “dev” branch would need to be created first in Azure
 * Credentials will be shared privately or found in Azure portal
