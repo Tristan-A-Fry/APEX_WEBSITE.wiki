@@ -1,9 +1,11 @@
 Local Development Setup:
 * Prerequisites: Node.js 22.9.0, package manager, SWA cli
 * Installation steps:
-`npm install`
-`npm install -g @azure/static-web-apps-cli`
-`npm run dev` 
+```
+> npm install
+> npm install -g @azure/static-web-apps-cli
+> npm run dev
+```
 
 Build for Production:
 ```
