@@ -1,0 +1,15 @@
+```
+/public 
+/src
+  /assets
+  /components
+  /data
+  /pages
+  /utils
+  App.jsx 
+  main.jsx
+  index.css
+staticwebapp.config.json
+swa-cli.config.json
+vite.config.js
+```
