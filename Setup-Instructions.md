@@ -9,6 +9,7 @@ Local Development Setup:
 > `npm run build`\
 > `swa build `\
 > `swa deploy --env=production --deployment-token={INSERT TOKEN}`\
+
 Deployment Process:
 * Code is deployed to Azure using azure static webapps 
 * “--environment-production” deploys to the production environment. This can be changed to a “dev” branch before production if needed
