@@ -7,4 +7,4 @@ Purpose:
 Technology Stack: 
 * Framework / Library: React.js, Vite, Tailwind CSS 
 * Tooling: Git (plans to migrate to Azure, and Azure DevOps: TBD) 
-* Hosting: Azure
+* Hosting: Azure -> https://mango-coast-01f1ed61e.1.azurestaticapps.net/
