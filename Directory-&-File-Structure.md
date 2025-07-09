@@ -23,4 +23,5 @@ vite.config.js
   * Contains routes **
 * SWA cli config (swa-cli.config.json)
   * Config file for the Azure SWA CLI, defines environment settings for local development and deployment
+  * ![Picture1](https://github.com/user-attachments/assets/d870668d-4935-46cb-9688-e551714ac9a5)
   * `outputLocation` is a line of interest
