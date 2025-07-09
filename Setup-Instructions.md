@@ -6,9 +6,11 @@ Local Development Setup:
 `npm run dev` 
 
 Build for Production:
-``` > npm run build
+```
+> npm run build
 > swa build 
-> swa deploy --env=production --deployment-token={INSERT TOKEN}```
+> swa deploy --env=production --deployment-token={INSERT TOKEN}
+```
 
 Deployment Process:
 * Code is deployed to Azure using azure static webapps 
